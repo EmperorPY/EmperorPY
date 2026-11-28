@@ -18,9 +18,8 @@ Python • GUIs • APIs • Encryption • Saving data
 
 ## Goals
 
-Make a small neural link in pytorch and turn it into a chatbot.
 20 followers.
-Dream is to go into back end or game development.
+Dream is to go into back end, ai or game development.
 Go to a good university.
 Mojang can i have an internship🙏
 
@@ -40,7 +39,7 @@ Mojang can i have an internship🙏
 
 ## Currently Learning
 
-Advanced Python • Bigger projects • More Libraries • Useful projects • Pytorch on the side
+Advanced Python • Bigger projects • More Libraries • Useful projects • Advanced Encryption Concepts
 
 ---
 
