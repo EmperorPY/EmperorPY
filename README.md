@@ -43,6 +43,11 @@ Advanced Python • Bigger projects • More Libraries • Useful projects • A
 
 ---
 
+## Navigation
+
+How to Navigate My Profile:
+Welcome to my GitHub! Across my repositories, you can follow my complete progression as a Year 10 Python developer—from my earliest console scripts to full desktop applications. For my best and most active work, check out my Pinned Repositories right below, featuring flagship builds like EMPEROR HUB (an all-in-one school utility and game suite), EnigmaLite (a salted AES encryption tool), NetProwler (a live WiFi diagnostics dashboard), and more. If you explore my Repositories tab, you'll also find several Public Archive projects; these are my early learning milestones (like my first file-handling scripts, Caesar Cipher, and text RPGs) kept read-only to show where I started in my journey.
+
 ## Contact Me
  
 Email: [marsala.pino1@gmail.com](mailto:marsala.pino1@gmail.com)  
