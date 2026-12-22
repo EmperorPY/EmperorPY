@@ -14,7 +14,7 @@
 
 ## Skills
 
-Python • GUIs • APIs • Encryption • Reading andd writing data • Network analasis.
+Python • GUIs • APIs • Encryption • Reading and writing data • Network analasis.
 
 ## Goals
 
